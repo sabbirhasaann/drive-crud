@@ -51,3 +51,5 @@ windows/
 ios/
 web/
 macos/
+.env
+dev.env
