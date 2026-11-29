@@ -1,8 +1,6 @@
-import '../entities/user.dart';
-
 abstract class AuthService {
   Future<void> initialize();
-  Future<User?> restoreSession();
-  Future<User?> signIn();
+  Future<Map<String, dynamic>?> restoreSession();
+  Future<Map<String, dynamic>?> signIn();
   Future<void> signOut();
 }

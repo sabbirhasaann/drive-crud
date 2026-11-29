@@ -1,8 +1,8 @@
-import '../entities/user.dart';
+import '../entities/google_user.dart';
 
 abstract class AuthRepository {
-  Future<User?> signIn();
-  Future<User?> restoreSession();
+  Future<GoogleUser?> signIn();
+  Future<GoogleUser?> restoreSession();
   Future<void> initialize();
   Future<void> signOut();
 }

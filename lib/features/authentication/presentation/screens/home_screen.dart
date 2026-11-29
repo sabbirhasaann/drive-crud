@@ -7,7 +7,14 @@ class HomeScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final repository = ref.read(authControllerProvider.notifier);
+    final authState = ref.watch(authControllerProvider);
+
     return Scaffold(
+      appBar: AppBar(
+        title: Text(
+          authState.user?.familyName ?? 'No name',
+        ),
+      ),
       body: Center(
         child: Column(
           mainAxisAlignment: .center,

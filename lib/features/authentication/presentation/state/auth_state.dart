@@ -1,4 +1,4 @@
-import '../../domain/entities/user.dart';
+import '../../domain/entities/google_user.dart';
 
 enum AuthStatus {
   restoring,
@@ -8,7 +8,7 @@ enum AuthStatus {
 
 class AuthState {
   final AuthStatus status;
-  final User? user;
+  final GoogleUser? user;
 
   AuthState({
     required this.status,
@@ -17,7 +17,7 @@ class AuthState {
 
   AuthState copyWith({
     AuthStatus? status,
-    User? user,
+    GoogleUser? user,
   }) {
     return AuthState(
       status: status ?? this.status,

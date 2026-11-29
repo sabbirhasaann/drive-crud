@@ -35,6 +35,8 @@ class AuthController extends Notifier<AuthState> {
           status: AuthStatus.authenticated,
           user: user,
         );
+
+        print("Family name: ${user.familyName}");
       } else {
         state = state.copyWith(
           status: AuthStatus.unAuthenticated,
