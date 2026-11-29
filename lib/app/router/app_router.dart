@@ -1,4 +1,4 @@
-import 'package:drive_crud/features/authentication/presentation/providers/auth_controller_provider.dart';
+import 'package:drive_crud/core/providers/auth_controller_provider.dart';
 import 'package:drive_crud/features/authentication/presentation/screens/home_screen.dart';
 import 'package:drive_crud/features/authentication/presentation/state/auth_state.dart';
 import 'package:flutter/material.dart';
